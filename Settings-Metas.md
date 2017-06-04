@@ -1,7 +1,7 @@
 Available in admin menu Settings, WooPoly, Metas List, (`/wp-admin/options-general.php?page=hyyan-wpi` Metas List tab).
 See also [[Settings, Features|Settings---Features]] 
 
-##Metas List
+## Metas List
 
 ### General Metas	
 * Product-type: leave enabled, should be always be the same in all languages
