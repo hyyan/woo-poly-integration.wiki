@@ -1,3 +1,6 @@
+Available in admin menu Settings, WooPoly, Features, (`/wp-admin/options-general.php?page=hyyan-wpi` Features tab).
+See also [[Settings, Metas|Settings-Metas]] 
+
 ## Features 
 
 Most of these features should normally be left in the default settings, however they are available for flexibility.
