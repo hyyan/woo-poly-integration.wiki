@@ -12,7 +12,7 @@ Also you might like to turn on the feature for New Translation Behaviour.
 * **Translate Tags**	Enable tags translations
 * **Translate Attributes**	Enable attributes translations
 * **New Translation Behaviour**	When creating new translations, start with blank text, copy or machine translation? (You may want to turn this off if using Polylang Pro, Lingotek or other automatic copy-or-translation solution.)
-    **Blank Text**
-    **Copy Source**
-    **Translate Source** (coming soon.. until available will use Copy Source)
+    * **Blank Text**
+    * **Copy Source**
+    * **Translate Source** (coming soon.. until available will use Copy Source)
 * **Translation Downloader**	Helper to automatically download Woocommerce translation files when a new polylang language is added.  Turn off if you have another solution or you are doing a local development without internet connection.   But don't come back and raise issues later about WooCommerce text not being translated, if you didn't download the translation files!
