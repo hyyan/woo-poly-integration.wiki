@@ -9,7 +9,7 @@ So generally the same performance recommendations apply as with any installation
    Note: check that your cart, checkout and account pages are excluded from caching, if necessary, specifically add these terms (and any translations you are using for them) to the list of urls which should not be cached.
 
 
-##Client
+## Client
 
 Additional recommendations for editing products on a slow computer:
 
