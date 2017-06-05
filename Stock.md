@@ -12,6 +12,6 @@ For example:
 
 If you have a good use case for turning off Stock synchronization, please add the use case here.
 
-Note that to completely turn off stock synchronization you need to turn off both the [[Metas|Settings-Metas]] and [[Features||Settings---Features]] settings for Stock.
+Note that to completely turn off stock synchronization you need to turn off both the [[Metas|Settings-Metas]] and [[Features|Settings---Features]] settings for Stock.
 
  
