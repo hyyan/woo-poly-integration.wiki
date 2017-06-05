@@ -1,4 +1,5 @@
-## Summary 
+## Summary
+
 1. Before you start using WordPress you probably should already fix your base site language and permalink structure
 1. after activating WooCommerce you should run through the initial setup 
 1. after Polylang you should add the languages you need and set the permalinks
@@ -6,14 +7,26 @@
 1. before translating a set of products, create and [[translate taxonomies|taxonomies]]: the categories, tags and attributes which these products will use
 
 
-## Preparation 
+## Preparation
+
 1. First, make sure you have done in the initial [[setup|installation]] including basic configuration of Wordpress, WooCommerce and Polylang.
 1. At this point you should know what languages you are going to use and what your urls look like (eg lang2.mysite.com or mysite.com/lang2 etc) and you should have translated some site pages, now you can activate woo-poly-integration
 
 
-
 ## Before your first product translation
+Before you start translating, you should:
+* Translate global WooCommerce options which this plugin adds to [[Polylang Strings Translations|Strings-translations]]
+* Check the WooCommerce-Polylang Integration [[Features|Settings---Features]] and [[Metas|Settings-Metas]] since **these settings apply site-wide for all products**. 
+* See the rest of this wiki for additional discussion for example on [[Stock|Stock]] and [[Pricing|Pricing]].
 
 
+## Setting up a new product category
+Before adding your products, please create and translate the Categories, Tags and Attributes which you are going to use for these products:
+1. [[Product Categories|Product-Categories]] and Tags
+1. [[Product Attributes|Product-Attributes]]  Note: after create a new Product attribute, remember to both translate the name in Polylang Strings Translations, and if you also want to translate the Attribute Terms (the values), go to Polylang settings page Languages, Settings, Custom post types and Taxonomies /wp-admin/admin.php?page=mlang_settings and enable translation for the new attribute - see [[Product Attributes|Product-Attributes]]
+The plugin does have the capability to fill in missing translations for Categories, Tags and Attributes to avoid errors when you create a product translation.  It does this by copying the source language value of the attribute. 
+ Any slugs created will be source language slug with language suffix, for example English "color" automatic fill-in translation in Spanish will be created as Name "color" and slug "color-es".
+
+After creating the products it's a good idea to go back to Products, Tags and Products Attributes to review any new Tags and attribute Terms which may have been created during the editing process.
 
 
