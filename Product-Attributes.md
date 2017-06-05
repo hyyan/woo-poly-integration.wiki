@@ -10,5 +10,3 @@ Term translation can be turned on or off for each individual Product Attribute: 
 ![Enable individual attributes for translation in Polylang Languages, Settings, Custom Post Types and Taxonomies](https://github.com/hyyan/woo-poly-integration/blob/master/assets/polylang-settings-tax.gif)
 
 If you don't see the Product attributes here, check that Translate Attributes is enabled  in admin menu [[Settings, WooPoly, Features|Settings---Features]], (`/wp-admin/options-general.php?page=hyyan-wpi` Features tab).
-
-![Enable Product Attribute Translation in woo-poly](https://github.com/hyyan/woo-poly-integration/blob/master/assets/woo-poly-features.gif)
