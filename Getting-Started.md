@@ -13,14 +13,24 @@
 1. At this point you should know what languages you are going to use and what your urls look like (eg lang2.mysite.com or mysite.com/lang2 etc) and you should have translated some site pages, now you can activate woo-poly-integration
 
 
-## Before your first product translation
+## Global Translation Settings
 Before you start translating, you should:
-* Translate global WooCommerce options which this plugin adds to [[Polylang Strings Translations|Strings-translations]]
 * Check the WooCommerce-Polylang Integration [[Features|Settings---Features]] and [[Metas|Settings-Metas]] since **these settings apply site-wide for all products**. 
 * See the rest of this wiki for additional discussion for example on [[Stock|Stock]] and [[Pricing|Pricing]].
 
 
-## Setting up a new product category
+## Adding a new Language
+For each new language, first there are several steps to do in Polylang and Wordpress:
+1. Add new language to Polylang
+1. Add translation pages for the standard WooCommerce pages Shop, Basket, Checkout, My Account
+1. Add menu for the new language to Wordpress
+The site won't be usable in the new language without these steps!
+Next:
+* Translate global WooCommerce options which this plugin adds to [[Polylang Strings Translations|Strings-translations]]
+* Translate the [[Product Categories|Product-Categories]], Product Tags and [[Product Attributes|Product-Attributes]], the same as setting up a new Product Category below.
+
+
+## Setting up a new Product Category
 Before adding your products, please create and translate the Categories, Tags and Attributes which you are going to use for these products:
 1. [[Product Categories|Product-Categories]] and Tags
 1. [[Product Attributes|Product-Attributes]]  Note: after create a new Product attribute, remember to both translate the name in Polylang Strings Translations, and if you also want to translate the Attribute Terms (the values), go to Polylang settings page Languages, Settings, Custom post types and Taxonomies /wp-admin/admin.php?page=mlang_settings and enable translation for the new attribute - see [[Product Attributes|Product-Attributes]]
