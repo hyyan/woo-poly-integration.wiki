@@ -1,6 +1,6 @@
 Welcome to the woo-poly-integration wiki!
 We suggest you review the [[Getting Started|Getting-Started]] guide first.
-Also, before using the product, please make sure you have WooCommerce and basic Wordpress-Polylang translation working.  This is not a commercial product and support is by volunteers in their spare time only, so please check you have understood and followed the basics before reporting any problems.
+Also, before using the product, please make sure you have WooCommerce and basic Wordpress-Polylang translation working.  This is not a commercial product, it's entirely free and open source, and support is by volunteers in their spare time only, so please check you have understood and followed the basics before reporting any problems.
 
 
 ## Overview
