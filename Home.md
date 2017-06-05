@@ -13,9 +13,8 @@ woo-poly-integration provides shop managers with a lightweight open-source solut
 This solution does not automatically use Google Translate or other translation tool: if an internet user wants automatic translation there are plenty of browser tools which they can use to do this, however automatic translation is just not good enough for convincing customer service. 
 Instead the tool currently does a simple copy-source text to help the translation process.
 
-Similarly this solution does *not* link to a network of translators, and at the time of writing is *not* retested with the Polylang Lingotek solution which has previously been tested negatively.  Instead, the recommendation is not to translate to languages in which the shop cannot provide customer service: if you just outsourced the translation to a language you don't understand then:
-* how do you check the translation quality?
-* how do you answer detailed customer questions?
+Similarly this solution does *not* link to a network of translators, and at the time of writing is *not* retested with the Polylang Lingotek solution which has previously been tested negatively.  Instead, the recommendation is not to translate to languages in which the shop cannot provide customer service: if you just outsourced the translation to a language you don't understand then how do you check the translation quality? and how do you answer detailed customer questions?
+
 The shop team should be the product experts and know or learn the important terminology for their product in the target languages. 
 
 So the most common scenario is that the shop team are doing the translation into the languages in which the team is able to offer customer service.  
