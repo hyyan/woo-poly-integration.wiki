@@ -10,11 +10,13 @@ woo-poly-integration adds the following types of strings to the Polylang strings
 * **WooCommerce Payment Gateways** After adding a new payment gateway check here for translation options for title and description
 
 ## WooCommerce Attributes
-!(https://github.com/hyyan/woo-poly-integration/blob/master/assets/strings-translations-attributes.gif)
+![Strings Translations for Product Attributes names](https://github.com/hyyan/woo-poly-integration/blob/master/assets/strings-translations-attributes.gif)
 This section allows the translation of all Attribute names appearing under [[Products\Attributes|Attributes]] regardless of whether the attribute values (Terms) are going to be translated. 
 For detail on the Term translation options see [[Products\Attributes|Attributes]].
 
 
 ## WooCommerce Taxes
-If you display tax as part of the price you can now customize how this is translated.  The string includes a parameter for the price so you can display text before or after in different languages.
-!(https://github.com/hyyan/woo-poly-integration/blob/master/assets/polylang-settings-tax.gif)
+If you display tax as part of the price you can now customize how this is translated.  The string includes a parameter for the price so you can display text before or after in different languages for example:
+* ({price_including_tax} inc VAT)
+* (con IVA {price_including_tax})
+![Strings Translations examples for price Tax display](https://github.com/hyyan/woo-poly-integration/blob/master/assets/polylang-settings-tax.gif)
