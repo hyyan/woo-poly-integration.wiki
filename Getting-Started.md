@@ -4,7 +4,7 @@
 1. after activating WooCommerce you should run through the initial setup 
 1. after Polylang you should add the languages you need and set the permalinks
 1. after activating woo-poly-integration, set the configuration to match your [[use case|use-cases]] 
-1. before translating a set of products, create and [[translate taxonomies|taxonomies]]: the categories, tags and attributes which these products will use
+1. before translating a set of products, create and translate the [[Product Categories and Tags|Product-Categories]] and [[Product Attributes|Product-Attributes]] which these products will use
 
 
 ## Preparation
