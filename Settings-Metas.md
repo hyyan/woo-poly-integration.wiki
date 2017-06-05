@@ -32,6 +32,7 @@ See note [[Features|Settings---Features]], Stock.  Stock synchronisation can be 
 * Sold Individually
 Stock Metas: see also Features, Stock Sync
 
+## Metas List page 2.. scroll on for more Metas
 ![Metas page 2](https://github.com/hyyan/woo-poly-integration/blob/master/assets/woo-poly-metas2.gif)
 ### ShippingClass Metas	
 Should normally be left on, so the same size/weight information is available in all languages
