@@ -22,3 +22,5 @@ Also you might like to turn on the feature for New Translation Behaviour.
     * **Copy Source** when creating a new translation, copy from source.  Note that the copy may be based on the current screen, for example if the base language is English you choose for example to create a Spanish translation from within the edit screen for Italian then Italian will be used to create the Spanish version..
     * **Translate Source** (coming soon.. until available will use Copy Source, select this option to upgrade to translation when available)
 * **Translation Downloader**	Helper to automatically download Woocommerce translation files when a new polylang language is added.  Turn off if you have another solution or you are doing a local development without internet connection.   But don't come back and raise issues later about WooCommerce text not being translated, if you didn't download the translation files!
+
+![WooPoly Features screenshot](https://github.com/hyyan/woo-poly-integration/blob/master/assets/woo-poly-features.gif)
