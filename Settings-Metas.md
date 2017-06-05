@@ -2,7 +2,7 @@ Available in admin menu Settings, WooPoly, Metas List, (`/wp-admin/options-gener
 See also [[Settings, Features|Settings---Features]] 
 
 ## Metas List
-
+![Metas page](https://github.com/hyyan/woo-poly-integration/blob/master/assets/woo-poly-metas1.gif)
 ### General Metas	
 * Product-type: leave enabled, should be always be the same in all languages
 * Virtual: leave enabled, should be always be the same in all languages
@@ -31,6 +31,7 @@ See note [[Features|Settings---Features]], Stock.  Stock synchronisation can be 
 * Sold Individually
 Stock Metas: see also Features, Stock Sync
 
+![Metas page 2](https://github.com/hyyan/woo-poly-integration/blob/master/assets/woo-poly-metas2.gif)
 ###ShippingClass Metas	
 Should normally be left on, so the same size/weight information is available in all languages
 * Weight
