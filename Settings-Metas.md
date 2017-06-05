@@ -21,8 +21,9 @@ Note: turning off these features may not have the desired effect: to control the
 * Menu Order       (Page order)
 * Thumbnail Id     (Featured image)
 * Comment Status
+![Related Polylang settings](https://github.com/hyyan/woo-poly-integration/blob/master/assets/polylang-settings-sync.gif)
 
-###Stock Metas	
+### Stock Metas	
 See note [[Features|Settings---Features]], Stock.  Stock synchronisation can be turned off if both Features\Stock and the Stock Metas are turned off.  These options can be turned off individually but a more normal use case would be to leave them all on or all off.  For example if your products are localized (different packaging, different electrical plug etc for each language) then you might want to manage separate stock inventory for each language.
 * Manage Stock
 * Stock
@@ -32,7 +33,7 @@ See note [[Features|Settings---Features]], Stock.  Stock synchronisation can be 
 Stock Metas: see also Features, Stock Sync
 
 ![Metas page 2](https://github.com/hyyan/woo-poly-integration/blob/master/assets/woo-poly-metas2.gif)
-###ShippingClass Metas	
+### ShippingClass Metas	
 Should normally be left on, so the same size/weight information is available in all languages
 * Weight
 * Length
@@ -40,7 +41,7 @@ Should normally be left on, so the same size/weight information is available in 
 * Height
 * Product Shipping Class  (again should normally be left on, shipping price will be determined by shipping calculator based on customer location rather than by language)
 
-###Attributes Metas	
+### Attributes Metas	
 * Product Attributes - the global Products\Attributes are actually enabled for translation in [[Settings, Features|Settings---Features]] and then managed in Polylang settings page Languages, Settings, Custom post types and Taxonomies /wp-admin/admin.php?page=mlang_settings
 * Custom Product Attributes:  This setting applies to attributes added directly to individual products, as opposed to Products\Attributes which allows attributes and their values or translations to be shared across products/languages.   Note also that the name of the custom attribute can't readily be translated.
     * if *on* all custom attributes will be synchronised from base language
