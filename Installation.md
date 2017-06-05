@@ -23,3 +23,17 @@ extract it there.
 ### Composer way
 
 1. run composer command : ``` composer require hyyan/woo-poly-integration```
+
+
+## Upgrade from WooCommerce 2.x
+
+WooCommerce Polylang Integration 1.0.0 is the first release for WooCommerce 3.x.
+DO NOT install until you are doing the upgrade to WooCommerce 3.x.
+
+If you are currently on WooCommerce 2.x, we recommend:
+0. Take a backup, especially of the database and the current versions of WooCommerce and woocommmerce-polylang integration. And do EVERYTHING in a test environment first.  Test. 
+WooCommerce 3 has a large number of breaking changes which may and do break other plugins.
+1. temporarily deactivate this plugin, 
+2. upgrade WooCommerce and this plugin
+3. run WooCommerce database upgrade following the wooCommerce prompt
+4. reactivate this plugin
