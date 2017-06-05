@@ -11,8 +11,8 @@ woo-poly-integration adds the following types of strings to the Polylang strings
 
 ## WooCommerce Attributes
 ![Strings Translations for Product Attributes names](https://github.com/hyyan/woo-poly-integration/blob/master/assets/strings-translations-attributes.gif)
-This section allows the translation of all Attribute names appearing under [[Products\Attributes|Attributes]] regardless of whether the attribute values (Terms) are going to be translated. 
-For detail on the Term translation options see [[Products\Attributes|Attributes]].
+This section allows the translation of all Attribute names appearing under [[Products\Attributes|Product-Attributes]] regardless of whether the attribute values (Terms) are going to be translated. 
+For detail on the Term translation options see [[Products\Attributes|Product-Attributes]].
 
 
 ## WooCommerce Taxes
