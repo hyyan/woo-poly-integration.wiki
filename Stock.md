@@ -1,4 +1,4 @@
-WooCommmerce has a fairly Inventory management model, which allows for a single pool of stock (no concept of different warehouses in different locations) without further plugins.
+WooCommmerce has a fairly simple Inventory management model, which allows for a single pool of stock (no concept of different warehouses in different locations) without further plugins.
 
 If you use this option in WooCommerce-Polylang environment then you do have the option as to whether to manage stock separately for each language version of the products, or unified as one pool of stock available in different languages.
 
