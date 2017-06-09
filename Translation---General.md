@@ -43,12 +43,14 @@ If there is no version for the current language the item may be considered unava
 
 ### Polylang Strings Translations
 These are translated in the Polylang strings translation table (Languages, Strings translations - normally found at /wp-admin/admin.php?page=mlang_strings) and used from code like this:
-`//register string for translation`
-`pll_register_string($name, $string, $group, $multiline);`
-`//return the text or translation`
-`pll__($variable)  `
-`//echo the text or translation`
-`pll_e($variable)`
+```
+//register string for translation
+pll_register_string($name, $string, $group, $multiline);
+//return the text or translation
+pll__($variable)
+//echo the text or translation
+pll_e($variable)
+```
 
 See [[Strings translations|Strings-translations]] on this wiki for more information.
 
