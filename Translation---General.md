@@ -56,8 +56,8 @@ See [[Strings translations|Strings-translations]] on this wiki for more informat
 
 
 ## Further information
-[WordPress translation handbook](https://make.wordpress.org/polyglots/handbook/)
-[Loco Translate](https://en-gb.wordpress.org/plugins/loco-translate/)
-[WooCommerce translation project](https://translate.wordpress.org/projects/wp-plugins/woocommerce)
-[Translate this plugin](https://translate.wordpress.org/projects/wp-plugins/woo-poly-integration)
-[Polylang Documentation](https://polylang.wordpress.com/documentation/)
+* [WordPress translation handbook](https://make.wordpress.org/polyglots/handbook/)
+* [Loco Translate](https://en-gb.wordpress.org/plugins/loco-translate/)
+* [WooCommerce translation project](https://translate.wordpress.org/projects/wp-plugins/woocommerce)
+* [Translate this plugin](https://translate.wordpress.org/projects/wp-plugins/woo-poly-integration)
+* [Polylang Documentation](https://polylang.wordpress.com/documentation/)
