@@ -29,6 +29,8 @@ If any of this design time text is not translated there are two likely possibili
 1. the text item has not been translated or the translation file is out of date.  The Plugin Loco Translate can help check and fix this.  Use the Sync function to re-scan the source code and it will find texts translated by the __() and _e() functions which is missing from the language file.  You can then create new files for additional languages or fill in missing language screens.
 2. if the string does not appear in the translation files even after synchronisation, probably source code does not use the the __() and _e() functions or refers to wrong text domain.  This needs change in the source code. 
 
+_Tip: Remember to check if the string you are looking for is actually from WooCommerce or from an additional plugin you have installed, which should have its own language file._
+
 ## Polylang Translation mechanism
 
 Polylang translates text which is created at runtime.
