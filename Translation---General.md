@@ -12,10 +12,12 @@ ALL text which is created at design time should be translated using standard Wor
 
 The built-in WordPress translation mechanism uses these types of functions in the source code to return localized text:
 
-`//return the text or translation for this domain `
-`__('text to translate', 'text domain')  `
-`//echo the text or translation`
-`_e('text to translate', 'text domain')`
+```
+//return the text or translation for this domain
+__('text to translate', 'text domain')
+//echo the text or translation
+_e('text to translate', 'text domain')
+```
 
 These functions look up the text value in the language file for the current text domain.
 The text domain is normally the name of the component and the related language file: normally every plugin and every theme has its own language files for each language.  These are the .mo and .po files stored in wp-content\languages and also in some cases under the individual plug or theme \languages directory.
