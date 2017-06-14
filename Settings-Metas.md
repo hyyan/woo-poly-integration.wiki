@@ -1,7 +1,7 @@
 Available in admin menu Settings, WooPoly, Metas List, (`/wp-admin/options-general.php?page=hyyan-wpi` Metas List tab).
 See also [[Settings, Features|Settings---Features]] 
 
-Note, this page covers standard WooCommerce Metas, to control synchronization of additional data added by extension plugins, [[see this page|Product-Meta-and-Custom-Fields].
+Note, this page covers standard WooCommerce Metas, to control synchronization of additional data added by extension plugins, see [[Product Meta and Custom Fields|Product-Meta-and-Custom-Fields]].
 
 ## Metas List
 ![Metas page](https://github.com/hyyan/woo-poly-integration/blob/master/assets/woo-poly-metas1.gif)
