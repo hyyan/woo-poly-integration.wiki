@@ -14,6 +14,6 @@ The ability to turn off price synchronisation is not intended to support differe
 It's not recommended to couple language to currency, since languages such as English, Spanish, French, Arabic are used in many countries with different currencies, and indeed many countries have speakers of multiple languages.  (Eg: Spanish speakers in USA, French speaking provinces of USA and Canada etc etc). 
 
 Multi-currency solutions recommended by the community include:
-* 'Currency Switcher for WooCommerce' Plugin by Algoritmika Ltd
+* [Currency Switcher for WooCommerce](https://wordpress.org/plugins/currency-switcher-woocommerce/) Plugin by Algoritmika Ltd
 
 
