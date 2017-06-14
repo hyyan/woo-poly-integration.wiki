@@ -1,0 +1,54 @@
+woo-poly-integration [[Meta settings|Settings-Metas]] extends Polylang Meta synchronisation to cover the WooCommerce Meta information for Products _as provided by a standard WooCommerce installation_.
+
+Additional plugins may extend Products to add additional information which is not handled by woo-poly.
+The basic control to allow synchronisation of additional meta is in Polylang, see Languages, Settings, Synchronisation, Custom fields: 
+![Related Polylang settings](https://github.com/hyyan/woo-poly-integration/blob/master/assets/polylang-settings-sync.gif)
+
+If this is enabled, then Polylang does the following:
+
+- if the field name (meta_key) starts with `'_'` underscore character, the field is not synchronised
+- otherwise the field is synchronised.
+
+Not sure which meta keys you need to check?
+3 ways to tell:
+
+1. Inspect the input field in the Product Edit window, the name="" attribute will normally help identify the meta_key
+2. SELECT * FROM wp_post_meta WHERE post_id = _your product id_  - in the url of the Product edit window, ?post=1234&action=edit here 1234 is the product id
+3. check the code, debug
+
+Here is an example of changing the Polylang default behaviour so some fields which are not normally synchronised to translated Products can be synchronised.
+
+Currency Switcher for WooCommerce By Algoritmika Ltd adds some additional meta at product level if you set prices in other currencies at the product level, they will be saved like this  in wp_postmeta under meta keys such as:
+```
+_alg_currency_switcher_per_product_regular_price_EUR
+_alg_currency_switcher_per_product_sale_price_EUR
+_alg_currency_switcher_per_product_regular_price_GBP
+_alg_currency_switcher_per_product_sale_price_GBP
+``` 
+
+Since these fields start with `'_'` they will not normally be synchronised by Polylang.
+To change this we can use a Polylang filter like this:
+
+```
+/**
+ * Polylang meta filter, if true meta item will not be synchronized.
+ *
+ *
+ * @param string      $meta_key Meta key
+ * @param string|null $meta_type
+ * @return bool True if the key is protected, false otherwise.
+ */
+function allowSyncCurrencyMeta($protected, $meta_key, $meta_type)
+{
+    $meta_prefix = '_alg_currency_switcher_per_product_';
+    $length = strlen($meta_prefix);
+    if (substr($meta_key, 0, $length) === $meta_prefix){
+        return false;
+    } else {
+        return $protected;
+    }
+}
+add_filter( 'is_protected_meta', 'allowSyncCurrencyMeta', 10, 3);
+```
+
+The same principle works if you want to stop a field being synchronized, simply catch the $meta_key and return true to remove it from synchronization.
