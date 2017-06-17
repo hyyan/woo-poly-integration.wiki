@@ -31,7 +31,8 @@ For example:
 * for American audience, '$' always means 'USD' so Australian dollar price should be marked differently eg "A$".
 The same goes for Singapore Dollar, Hong Kong Dollar which all should be presented as $ in their local markets.
 
-## WooCommerce limitations
+## WooCommerce limitations.
+
 The tool localizes the formatting parameters used by WooCommerce where possible rather than completely replacing all number formatting within WooCommerce.
 
 The WooCommerce parameters include:
