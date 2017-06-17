@@ -24,9 +24,11 @@ Note that the decimal separator and thousands separator formatting is applied to
 The price formatting has some limitations, for example:
 
 ## Same language, different conventions.
-You may choose to configure one local for "English" in Polylang, however different English-speaking countries do use different currency symbols for the same currency.
+Different countries use the same language with some different variations.  If you only have one locale version of the language in Polylang, there are some differences that would be missed.
 
-For example, in Australia, the Australian dollar symbol is "$", so the US Dollar is referred to explicitly as USD.  Conversely if an American is being shown "$", it is expected to be US Dollar, so an Australian dollar price should be explicitly marked as eg "A$".
+For example:
+* in Australia, Australian dollar is '$', so US Dollar is 'USD'.
+* for American audience, '$' always means 'USD' so Australian dollar price should be marked differently eg "A$".
 The same goes for Singapore Dollar, Hong Kong Dollar which all should be presented as $ in their local markets.
 
 ## WooCommerce limitations
