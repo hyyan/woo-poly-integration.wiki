@@ -21,9 +21,9 @@ The approach taken by the plugin option Features, 'Use locale number formats' (s
 
 Note that the decimal separator and thousands separator formatting is applied to other numeric values where possible as part of the localisation solution.
 
-The price formatting has some limitations, for example:
+## Limitations
 
-## Same language, different conventions.
+### Same language, different conventions.
 Different countries use the same language with some different variations.  If you only have one locale version of the language in Polylang, there are some differences that would be missed.
 
 For example:
@@ -33,7 +33,7 @@ The same goes for Singapore Dollar, Hong Kong Dollar which all should be present
 
 If you need to implement this, hook the WooCommerce `apply_filters( 'woocommerce_currency_symbol', $currency_symbol, $currency )` and apply your own detailed locale formatting.
 
-## WooCommerce limitations.
+### WooCommerce limitations.
 
 The tool localizes the formatting parameters used by WooCommerce where possible rather than completely replacing all number formatting within WooCommerce.
 
@@ -45,6 +45,10 @@ The WooCommerce parameters include:
 
 This means that the parameters do not include unusual digit groupings, multipliers etc.
 
+### Environment
+
+There could be limitations based on locales available in the server installation.
+If so, code should fall back to standard WooCommerce / plugin configured behaviour.
 
 ## Alternatives 
 This feature can be turned off, for example you may have a localisation solution based on user country information obtained from geolocation or other means.  Please feel free to use the code structure in LocaleNumbers to create your own solution.
