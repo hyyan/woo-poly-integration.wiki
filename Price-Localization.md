@@ -11,6 +11,11 @@ How users expect to see this depends on their locale: their location and languag
      Germany: de_DE: 12.345,68 €
      France:  fr_FR: 12 345,68 €
 ```
+In PHP this is implemented by built-in libraries, as eg:
+```
+     formatter = new NumberFormatter($locale,  NumberFormatter::CURRENCY);
+     echo $locale. ': ' . $formatter->formatCurrency($amount, $currency);
+```
 
 The approach taken by the plugin option Features, 'Use locale number formats' (since v1.0.2) is to use the configured language locale in Polylang to do the formatting.
 
