@@ -37,12 +37,13 @@ It's hard to recommend particular currency switchers since most require a paid v
 
 #### [Aelia Currency Switcher for WooCommerce](https://aelia.co/shop/currency-switcher-woocommerce/)
 * no Free edition
-* probably the most complete implementation with it's own cache strategy, per-currency payment gateways, differential pricing (markup/margin per currency)
+* Free cache plugin: WooCommerce Cache Handler (and Aelia Foundation Classes for WooCommerce which it requires) are free and enable a Cache Handler page within WooCommerce settings with an option for "Enable Ajax Loader"
+* possible the most complete implementation with it's own cache strategy, per-currency payment gateways, differential pricing (markup/margin per currency) etc
 
 #### [woocommerce.com Currency Converter Widget](https://woocommerce.com/products/currency-converter-widget/)
 * no Free edition
-* Javascript (should be cache compatible)
-* limited features, front end indicative price only, checkout in store base currency
+* Javascript (so should be cache compatible)
+* limited features, front end indicative price only, checkout always in store base currency
 * woocommerce.com support
 
 
