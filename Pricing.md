@@ -19,7 +19,7 @@ It's hard to recommend particular currency switchers since most require a paid v
  
 #### Cache compatibility note.
 * Full html page output caching can give very significant (12x or more) speed and throughput [SuperCache with mod-rewrite and pre-cache or intermediary caching solution].  Most currency-switchers are not compatible.  
-* Automatic geolocation-based currency switching may not work (because no server-side PHP code is executed - that's why it's fast).  [Note: automatic switching is also not user friendly as geolocation is not accurate and the user may not want to be automatically switched.]
+* Automatic geolocation-based currency switching may not work (because no server-side PHP code is executed - that's why it's fast).  [Geolocation and automatic switch is also not entirely accurate or user friendly.]
 * WooCommerce Geolocate (with page caching support) adds an extra url parameter to break the cache by geolocation hash, which also requires some PHP execution to initially get the user geolocation.  While this is "compatible" with caching, some benefits are lost, for example it would be difficult to pre-cache different versions of each page for all the possible geolocations.
 
 #### [Currency Switcher for WooCommerce](https://wordpress.org/plugins/currency-switcher-woocommerce/) by Algoritmika Ltd.  
