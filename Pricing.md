@@ -13,7 +13,15 @@ If you do want to make an offer applying in one language only, you can also do t
 The ability to turn off price synchronisation is not intended to support different currencies for different languages.
 It's not recommended to couple language to currency, since languages such as English, Spanish, French, Arabic are used in many countries with different currencies, and indeed many countries have speakers of multiple languages.  (Eg: Spanish speakers in USA, French speaking provinces of USA and Canada etc etc). 
 
-Multi-currency solutions recommended by the community include:
-* [Currency Switcher for WooCommerce](https://wordpress.org/plugins/currency-switcher-woocommerce/) Plugin by Algoritmika Ltd
+### Currency Switchers
+
+It's hard to recommend particular currency switchers since most require a paid version:
+
+#### [Currency Switcher for WooCommerce](https://wordpress.org/plugins/currency-switcher-woocommerce/) by Algoritmika Ltd.  
+
+Free edition supports 2 additional currencies and is licensed under GPL3. 
+Algoritmika also produce [Booster for WooCommerce](https://wordpress.org/plugins/woocommerce-jetpack/) which has much more extensive features and seems to use the same url parameters etc as the Currency Switcher for WooCommerce.
+
+* [WooCommerce Currency Switcher](https://wordpress.org/plugins/woocommerce-currency-switcher/) by realmag777.  Free edition supports 1 additional currency.  This is the only tool that supports 
 
 
