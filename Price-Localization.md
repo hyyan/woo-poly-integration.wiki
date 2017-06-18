@@ -31,7 +31,8 @@ For example:
 * for American audience, '$' always means 'USD' so Australian dollar price should be marked differently eg "A$".
 The same goes for Singapore Dollar, Hong Kong Dollar which all should be presented as $ in their local markets.
 
-If you need to implement this, hook the WooCommerce `apply_filters( 'woocommerce_currency_symbol', $currency_symbol, $currency )` and apply your own detailed locale formatting.
+If you need to implement this, hook the WooCommerce `apply_filters( 'woocommerce_currency_symbol', $currency_symbol, $currency )` and apply your own detailed locale formatting.  (This needs a method for getting the detailed user locale, the exact method, eg from user selection / geolocation / browser settings / Request Accept-Language etc, which is out of scope of this plugin).
+
 
 ### WooCommerce limitations.
 
