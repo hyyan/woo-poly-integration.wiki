@@ -22,7 +22,11 @@ Before you start translating, you should:
 ## Adding a new Language
 For each new language, first there are several steps to do in Polylang and Wordpress:
 1. Add new language to Polylang
-1. Add translation pages for the standard WooCommerce pages Shop, Basket, Checkout, My Account
+1. Add translation pages for the standard WooCommerce pages Shop, Basket, Checkout, My Account: Just open each page and press the '+' button next to the language flags in the Languages section, this is [standard Polylang functionality](https://polylang.wordpress.com/documentation/setting-up-a-wordpress-multilingual-site-with-polylang/translating-posts-or-pages/).  note the contents area for each page should contain the same shortcode as the original language version eg:
+  * Shop:  [woocommerce_checkout]
+  * Basket: [woocommerce_cart]
+  * Checkout: [woocommerce_checkout]
+  * My Account: [woocommerce_my_account]
 1. Add menu for the new language to Wordpress
 The site won't be usable in the new language without these steps!
 Next:
