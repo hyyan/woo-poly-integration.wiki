@@ -31,16 +31,16 @@ For each new language, first there are several steps to do in Polylang and Wordp
 The site won't be usable in the new language without these steps!
 Next:
 * Translate global WooCommerce options which this plugin adds to [[Polylang Strings Translations|Strings-translations]]
-* Translate the [[Product Categories|Product-Categories]], Product Tags and [[Product Attributes|Product-Attributes]], the same as setting up a new Product Category below.
+* Translate the [[Product Categories|Product-Categories]], [[Product Tags|Product-Tags]] and [[Product Attributes|Product-Attributes]], the same as setting up a new Product Category below.
 
 
 ## Setting up a new Product Category
 Before adding your products, please create and translate the Categories, Tags and Attributes which you are going to use for these products:
-1. [[Product Categories|Product-Categories]] and Tags
+1. [[Product Categories|Product-Categories]] and [[Tags|Product-Tags]]
 1. [[Product Attributes|Product-Attributes]]  Note: after create a new Product attribute, remember to both translate the name in Polylang Strings Translations, and if you also want to translate the Attribute Terms (the values), go to Polylang settings page Languages, Settings, Custom post types and Taxonomies /wp-admin/admin.php?page=mlang_settings and enable translation for the new attribute - see [[Product Attributes|Product-Attributes]]
 The plugin does have the capability to fill in missing translations for Categories, Tags and Attributes to avoid errors when you create a product translation.  It does this by copying the source language value of the attribute. 
  Any slugs created will be source language slug with language suffix, for example English "color" automatic fill-in translation in Spanish will be created as Name "color" and slug "color-es".
 
-After creating the products it's a good idea to go back to Products, Tags and Products Attributes to review any new Tags and attribute Terms which may have been created during the editing process.
+After creating the products it's a good idea to go back to [[Product Tags|Product-Tags]] and [[Product Attributes|Product-Attributes]] to review any new Tags and attribute Terms which may have been created during the editing process.
 
 
