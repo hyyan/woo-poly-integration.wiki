@@ -34,6 +34,7 @@ Generally speaking, Variations are the most fragile, with all the tools not just
 ### woo-poly 1.0.2 or later
 - Bulk Edit or Quick Edit should be done in base language only and meta information will be automatically synchronised to translations.  
 The feature is still available on other languages but may have unexpected results, for example updates may be overwritten next time you save the first language version of the product.
+Also, if you use the feature while viewing listing of products in multiple languages, you may need to refresh the screen to see the results of synchronisation.
 
 ### woo-poly 1.0.1 or earlier 
 Bulk Edit / Quick edit from Products admin listing screen does not trigger any synchronisation.
