@@ -24,9 +24,10 @@ If you must import second language please bear in mind:
 So the process would be:
 1. Import products without variations into secondary language
 2. Open each new second language product for editing and in the language panel
-    1. set the correct language for the new translation and save
-    2. in the language panel box for first language you can type to search for the first/original language version of the product.  Take care not to choose the right product, if you choose a product which is already linked as this will unlink it.
-    3. once found, save and the translations will be connected and if their are variations, these should be copied across
+    1. set the correct language for the new translation and save (if this was not done by your import tool) 
+    2. open product _in the first language_ (the main site language) and in the language panel box by the flag for the second language you can type to search for the product to link to.  Take care to choose the right product, since if you choose a product which is already linked as this will unlink it and cause problems later.
+    3. once found, save and the translations will be connected and if their are variations, these should be copied across.  
+__please note that for Variations, the linking must be done from the first language__
 Generally speaking, Variations are the most fragile, with all the tools not just woo-poly, as many tools and also other shop platforms do not support variations completely or support them in a different way.
 
 ## Bulk Edit, Quick Edit
