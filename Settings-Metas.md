@@ -11,6 +11,7 @@ Note, this page covers standard WooCommerce Meta information for Products.  For 
 * Sku: Note if this setting is turned off after creating product translations woocommerce will start to give warnings as it now expects the SKU to be unique in each language 
 * Upsell Ids: leave enabled: the system will automatically show the Upsell in the right language if/when the translation exists.
 * Crosssell Ids: leave enabled: the system will automatically show the Cross-Sell in the right language if/when the translation exists.
+* Children: the components of group products: leave enabled to copy to translations, the system will automatically show the Group Components in the right language if/when the translation exists. 
 * Product Image Gallery:  normally leave this option on to share the image gallery in each language.  
     * If you want some pictures to be different in each language you can add those pictures to the product description which could contain different images 
     * If you want all pictures to be different in each language then turn off this option and other options for Featured Image synchronization. Polylang also has Settings, Media option for system wide language specific media.  Be aware that's a lot of work and a lot of extra files.
