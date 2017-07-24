@@ -2,7 +2,7 @@ woo-poly-integration is an extension to Polylang translation tool which allows t
 
 Let's try to explain that in terms of what you see on the screen:
  
-* **Adminstration screens:** Non-editable text on admin screens is all translated by wordpress translation mechanism which uses .po and .mo files as a dictionaries for each plugin/theme and language.
+* **Adminstration screens and front-end labels:** Non-editable text on screens is all translated by wordpress translation mechanism which uses .po and .mo files as a dictionaries for each plugin/theme and language.
 * **String Values in settings screens:** The initial value should be included in the wordpress translation files, however once the value is changed in the screen it won't match up with the dictionary so a different mechanism is needed.   WooCommerce Polylang Integration adds the relevant WooCommerce strings to Polylang [[Strings translations|Strings-translations]].  However if you don't see the value you need there, it may be that it hasn't been modified yet and is still using the default value in the translation files.
 * **Data items:** for example actual Products and Product Data, a different version of the Product or attribute should be created for each language.
 
