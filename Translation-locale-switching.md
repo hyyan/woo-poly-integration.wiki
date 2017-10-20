@@ -55,3 +55,12 @@ class myClass
     }
 }
 ```
+
+The actual locale switch might happen like this:
+```
+            if (function_exists('pll_get_post_language')){
+                $locale = pll_get_post_language($order->get_id(), 'locale'); 
+                switch_to_locale($locale );
+            }
+```
+Unfortunately load_textdomain() doesn't take a locale parameter, but it does do a filter which is why you need to also add_filter('plugin_locale', array($this, 'my_correct_locale')) to tell load_textdomain() which locale to use, if it is not the default.
