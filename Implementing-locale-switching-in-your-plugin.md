@@ -12,8 +12,8 @@ class myClass
     {
         add_action('plugins_loaded', array(__CLASS__, 'load_textdomain'));
         //locale management for translations
-        add_action('switch_locale', array($this, 'wcs_switch_locale'), 10, 1);
-        add_filter('plugin_locale', array($this, 'wcs_correct_locale'), 100, 2);
+        add_action('switch_locale', array($this, 'my_switch_locale'), 10, 1);
+        add_filter('plugin_locale', array($this, 'my_correct_locale'), 100, 2);
     }
 
     /**
@@ -21,7 +21,7 @@ class myClass
      */
     public static function load_textdomain()
     {
-        load_plugin_textdomain('wcs-sell-coupons', false, 'wcs-sell-coupons/languages/');
+        load_plugin_textdomain('my-text-domain', false, 'my-plugin/languages/');
     }
 
     /**
@@ -31,7 +31,7 @@ class myClass
      *
      * @param string $locale The new locale.
      */
-    public function wcs_switch_locale($locale)
+    public function my_switch_locale($locale)
     {
         $this->pluginlocale = $locale;
         $this->load_textdomain();
@@ -45,7 +45,7 @@ class myClass
      * @param string $locale The plugin's current locale.
      * @param string $domain Text domain. Unique identifier for retrieving translated strings.
      */
-    public function wcs_correct_locale($locale, $domain)
+    public function my_correct_locale($locale, $domain)
     {
         if ($this->pluginlocale) {
             return $this->pluginlocale;
