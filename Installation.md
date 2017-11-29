@@ -8,6 +8,8 @@ After activating Polylang, please complete Polylang basic configuration, woo-pol
     1. go to Languages, Languages /wp-admin/admin.php?page=mlang and add your chosen languages.
     2. go to Languages, Settings /wp-admin/admin.php?page=mlang_settings and check the options for URL modifications. Note that the Polylang URL setting "The language is set from content" is not compatible with the Polylang-WooCommerce-Plugin combination.
 
+    Make sure that Polylang is configured and working before installing this plugin. 
+
 
 ## How to install
 
