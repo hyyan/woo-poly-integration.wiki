@@ -4,9 +4,9 @@
     Please activate wooCommerce and run through the setup wizard or manually set the basic settings before activating the translation tool.
 
 2. **Polylang**  please use [latest version from Wordpress.org](https://wordpress.org/plugins/polylang/) or [Polylang.Pro](https://polylang.pro/).
-After activating Polylang, please complete Polylang basic configuration, woo-poly-integration can't do anything unless Polylang is configured, eg:
-    1. go to Languages, Languages /wp-admin/admin.php?page=mlang and add your chosen languages 
-    2. go to Languages, Settings /wp-admin/admin.php?page=mlang_settings and check the options for URL modifications
+After activating Polylang, please complete Polylang basic configuration, woo-poly-integration can't do anything unless Polylang is configured, that is:
+    1. go to Languages, Languages /wp-admin/admin.php?page=mlang and add your chosen languages.
+    2. go to Languages, Settings /wp-admin/admin.php?page=mlang_settings and check the options for URL modifications. Note that the Polylang URL setting "The language is set from content" is not compatible with the Polylang-WooCommerce-Plugin combination.
 
 
 ## How to install
@@ -18,7 +18,7 @@ In your site Admin, go to Plugins, Add New and search for Hyyan WooCommerce Poly
 
 1. Download the plugin as zip archive and then upload it to your wordpress plugins folder and
 extract it there.
-2. Activate the plugin from your admin panel
+2. Activate the plugin from your admin panel.
 
 ### Composer way
 
