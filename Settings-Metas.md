@@ -4,7 +4,7 @@ See also [[Settings, Features|Settings---Features]]
 Note, this page covers standard WooCommerce Meta information for Products.  For more information on synchronization of other data added by different extension plugins, see [[Product Meta and Custom Fields|Product-Meta-and-Custom-Fields]].
 
 ## Metas List
-![Metas page](https://github.com/hyyan/woo-poly-integration/blob/master/assets/woo-poly-metas1.gif)
+![Metas page](https://jonmoblog.files.wordpress.com/2017/12/woo-poly-metas1.gif)
 ### General Metas	
 * Product-type: leave enabled, should be always be the same in all languages
 * Virtual: leave enabled, should be always be the same in all languages
@@ -24,7 +24,7 @@ Note: turning off these features may not have the desired effect: to control the
 * Menu Order       (Page order)
 * Thumbnail Id     (Featured image)
 * Comment Status
-![Related Polylang settings](https://github.com/hyyan/woo-poly-integration/blob/master/assets/polylang-settings-sync.gif)
+![Related Polylang settings](https://jonmoblog.files.wordpress.com/2017/12/polylang-settings-sync.gif)
 
 ### Stock Metas	
 See note [[Features|Settings---Features]], Stock.  Stock synchronisation can be turned off if both Features\Stock and the Stock Metas are turned off.  These options can be turned off individually but a more normal use case would be to leave them all on or all off.  For example if your products are localized (different packaging, different electrical plug etc for each language) then you might want to manage separate stock inventory for each language.
@@ -36,7 +36,7 @@ See note [[Features|Settings---Features]], Stock.  Stock synchronisation can be 
 Stock Metas: see also Features, Stock Sync
 
 ## Metas List page 2.. scroll on for more Metas
-![Metas page 2](https://github.com/hyyan/woo-poly-integration/blob/master/assets/woo-poly-metas2.gif)
+![Metas page 2](https://jonmoblog.files.wordpress.com/2017/12/woo-poly-metas2.gif)
 ### ShippingClass Metas	
 Should normally be left on, so the same size/weight information is available in all languages
 * Weight
