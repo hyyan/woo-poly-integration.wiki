@@ -2,7 +2,7 @@ woo-poly-integration [[Meta settings|Settings-Metas]] extends Polylang Meta sync
 
 Additional plugins may extend Products to add additional information which is not handled by woo-poly.
 The basic control to allow synchronisation of additional meta is in Polylang, see Languages, Settings, Synchronisation, Custom fields: 
-![Related Polylang settings](https://github.com/hyyan/woo-poly-integration/blob/master/assets/polylang-settings-sync.gif)
+![Related Polylang settings](https://jonmoblog.files.wordpress.com/2017/12/polylang-settings-sync.gif)
 
 If this is enabled, then Polylang does the following:
 
