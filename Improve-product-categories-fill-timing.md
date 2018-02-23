@@ -1,0 +1,1 @@
+I suggest to permit to insert multiple products categories (and also post categories) translations from one page and without the need to reload the savign page for every language loosing time..
