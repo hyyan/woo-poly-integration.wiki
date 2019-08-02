@@ -1,3 +1,32 @@
+## Variations and custom fields note
+
+```
+/*
+ * stop synchronisation of field
+ */
+add_filter( 'woo-poly.product.disabledMetaSync', 'dontSyncMyCustomField', 10, 1 );
+function dontSyncMyCustomField( $fieldsNotToSync ) {
+	$fieldsNotToSync[] = 'my_field';
+	return $fieldsNotToSync;
+}
+/*
+ * stop locking of field
+ */
+add_filter( 'woo-poly.fieldsLockerVariableExcludeSelectors', 'dontLockMyCustomField', 10, 1 );
+function dontLockMyCustomField( $selectorsNotToLock ) {
+	$selectorsNotToLock[] = '[name^="my_field"]';
+	return $selectorsNotToLock;
+}
+
+```
+there are two separate concepts here, whether the field is locked or not, and whether the field is synchronized or not.
+
+just change my_field with the real name of your field
+
+## Standard products and Polyang meta synchronisation
+Currently this plugins uses Polylang post meta synchronisation except for variable products.
+This may change in the future as everything woocommerce now should be done using the woocommerce api rather than the wordpress post and post meta apis.
+
 woo-poly-integration [[Meta settings|Settings-Metas]] extends Polylang Meta synchronisation to cover the WooCommerce Meta information for Products _as provided by a standard WooCommerce installation_.
 
 Additional plugins may extend Products to add additional information which is not handled by woo-poly.
