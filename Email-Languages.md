@@ -1,6 +1,6 @@
 Emails and translation is a more complex than it looks: both to determine the right language and to ensure that everything in the email is translated.
 
-This article considers historic deficiencies and intrinsic limitations in the plugin and includes important notes to developers looking for maximum translation compatibility.
+This article considers historic deficiencies and intrinsic limitations in the plugin and includes important hints for plugin developers looking for maximum translation compatibility.
 
 ## Language vs Locale
 Language is not the same as Locale:
@@ -23,6 +23,9 @@ There are many different possible language variables:
 1. WordPress `get_locale()` this actually used to set the current language rather than get the current language, by applying filter to 'locale' and 'plugin_locale' so that subsequent calls to standard functions like `$woocommerce->load_plugin_textdomain();` which use get_locale() internally will get the locale can be co-erced into loading the correct language for the email.
 1. WordPress determine_locale() - returns user language if in Wordpress Admin otherwise returns get_locale() but also has its own filter and is also used by `$woocommerce->load_plugin_textdomain();`
 1. WordPress Base language - `( is_multisite() ) ? get_site_option( 'WPLANG' ) : get_option( 'WPLANG' );` - normally use get_locale() but this will be filtered as above
+
+For reliability this plugin will only use the first two to set the target language to avoid having to guess the most desirable language from context.
+It may however necessary to check the current language to determine whether a switch is necessary and to ensure the switch only happens once. 
 
 ### woocommerce_defer_transactional_emails
 At time of writing is set to false by default but can be filtered to turn on email background processing.
@@ -56,10 +59,13 @@ function my_load_email_textdomains() {
 add_action( 'woo-poly.Emails.afterSwitchLanguage', 'my_load_email_textdomains' );
 ```
 
- 
-2. 
+2. String values set in admin screens
+These can be set in one of two ways:
+* by default no value is set and the translation mechanism used is the WordPress translation files mechanism.  This is true for WordPress but not the case for some other plugins which will populate the default values to the options table on first installation.
+* when a value is set, it is saved to and translated at Polylang, Languages, Strings Translations, WooCommerce Emails /wp-admin/admin.php?page=mlang_strings&s&group=WooCommerce+Emails
 
-
+3. Data Items
+Most obviously Products but also all the associated meta and taxonomy data should normally be displayed in the same language as the rest of the email.
 
 
 ## WooCommerce Email firing
@@ -81,3 +87,4 @@ $recipient  = apply_filters( 'woocommerce_email_recipient_' . $this->id, $this->
 * the id is the id of the email as in new_order, new_account, reset_password etc
 * The object is the underlying object for the email - the order or user account the email is about
 with this information we can determine the correct language for the email.
+Obviously this and the other calls are called multiple times with the same parameters and we only want to switch language once.
