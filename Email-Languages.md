@@ -2,7 +2,31 @@ Emails and translation is a more complex than it looks: both to determine the ri
 
 This article considers historic deficiencies and intrinsic limitations in the plugin and includes important notes to developers looking for maximum translation compatibility.
 
+## Language vs Locale
+Language is not the same as Locale:
+* Language English by language code or slug 'en' is used in Polylang to tie post (and products and orders) to languages and is the default format returned from the Polylang api
+* Locale ie US-English (en_US) or UK-English (en_GB) is more specific than language and may affect:
+  * WordPress Translation files
+  * Date formats
+  * Number formats - there's an option in this plugin under Settings, WooPoly, Use locale number formats to show prices etc in the locale number format of the user interface.  Again this is turned off by default as is not necessarily consistent for all locales where a language is spoken.
+
+Although there may be only one version of a language in Polylang, the WordPress language switching is always by locale to pick up the correct language files.
+To review the installed languages see the Polylang admin page Language, Languages on the admin menu: /wp-admin/admin.php?page=mlang
+
+
 ## Multiple current languages - which language should the email be sent in?
+
+There are many different possible language variables:
+1. Order language - `pll_get_post_language` for the order id is the preferred option where order is is known
+1. User language - `get_user_locale( $user_id )` is preferred if there is no order id but the email is about a customer and the customer user id is known (eg reset password email)
+1. Polylang current language - this turns out not be useful to determine current language because the current language may not be set as expected by the end user, for example if the email is sent from an admin screen listing orders or users in all languages or from an IPN payment notification or other api call for example where woocommerce_defer_transactional_emails is set so that the email is trigged by cron rather than running in user context. 
+1. WordPress `get_locale()` this actually used to set the current language rather than get the current language, by applying filter to 'locale' and 'plugin_locale' so that subsequent calls to standard functions like `$woocommerce->load_plugin_textdomain();` which use get_locale() internally will get the locale can be co-erced into loading the correct language for the email.
+1. WordPress determine_locale() - returns user language if in Wordpress Admin otherwise returns get_locale() but also has its own filter and is also used by `$woocommerce->load_plugin_textdomain();`
+1. WordPress Base language - `( is_multisite() ) ? get_site_option( 'WPLANG' ) : get_option( 'WPLANG' );` - normally use get_locale() but this will be filtered as above
+
+### woocommerce_defer_transactional_emails
+At time of writing is set to false by default but can be filtered to turn on email background processing.
+
 
 ## 3 Translation Mechanisms - how to translate everything?
 
@@ -34,3 +58,26 @@ add_action( 'woo-poly.Emails.afterSwitchLanguage', 'my_load_email_textdomains' )
 
  
 2. 
+
+
+
+
+## WooCommerce Email firing
+### setup_locale() and filters 'woocommerce_email_setup_locale' and 'woocommerce_email_restore_locale' 
+When triggering and email the first thing WooCommerce does is to call setup_locale(), however this does not have an override and the only filter is 'woocommerce_email_setup_locale' which does not include any parameters to indicate which email is to be sent, about which object.
+This cannot be used to switch an email into the user language (which is the objective of this plugin) but in fact only could be used to force a user email to be switched to the site base locale.  Although this uses `wc_switch_to_site_locale()` which could be co-erced into switching into a different language by filtering get_locale() into the order locale for example, the lack of context on these filters makes it difficult to do reliably.
+Effectively the WooCommerce setup_locale() is ignored by this plugin, and should be suppressed to avoid excessive language switching operations.
+
+Next the email class will load the order and attempt to send it using code like:
+```
+if ( $this->is_enabled() && $this->get_recipient() ) {
+  $this->send( $this->get_recipient(), $this->get_subject(), $this->get_content(), $this->get_headers(), $this->get_attachments() );
+}
+```
+$this->get_recipient() is therefore the first call which has the full context about the email which is to be sent as has a filter like this:
+```
+$recipient  = apply_filters( 'woocommerce_email_recipient_' . $this->id, $this->recipient, $this->object, $this );
+```
+* the id is the id of the email as in new_order, new_account, reset_password etc
+* The object is the underlying object for the email - the order or user account the email is about
+with this information we can determine the correct language for the email.
