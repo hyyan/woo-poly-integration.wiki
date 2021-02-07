@@ -15,7 +15,7 @@ Product Attributes have a Name which is translatable and a set of Terms which ar
 ![Product Attributes](https://github.com/hyyan/woo-poly-integration/blob/master/assets/product-attributes.gif)
 
 All Product Attribute Names are added for translation to Polylang [[Strings Translations|Strings-translations]]
-![Product Attribute Title translation](https://github.com/hyyan/woo-poly-integration/blob/master/assets/strings-translations-attributes.gif)
+![Product Attribute Title translation](https://github.com/hyyan/woo-poly-integration/blob/master/assets/strings-translations-tax.gif)
 
 Term translation works the same way as the screens for [[Product Categories|Product-Categories]] and Tags.
 
