@@ -1,4 +1,7 @@
-Note, there's a sample function to get the translations for the current variation here:
-https://github.com/hyyan/woo-poly-integration/issues/168
+# Variation integration example
 
-This is useful if you have other plugins which use variations and you need to make sure they are updated correctly on save etc.
+The documentation has moved to the WooPoly documentation site.
+
+[Read this page: Variation integration example](https://hyyan.github.io/woo-poly-integration/advanced/variation-examples.html)
+
+[Browse all documentation](https://hyyan.github.io/woo-poly-integration/)

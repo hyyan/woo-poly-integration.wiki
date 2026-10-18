@@ -1,8 +1,7 @@
-Product Categories and Product Tags are enabled for translation in the same way as Post Categories and Tags.
-![Product Categories](https://github.com/hyyan/woo-poly-integration/blob/master/assets/product-categories.gif)
+# Product categories
 
-This is an optional feature, to check it is turned on, visit Settings\WooPoly (normally at /wp-admin/options-general.php?page=hyyan-wpi):
-![WooPoly Features](https://github.com/hyyan/woo-poly-integration/blob/master/assets/woo-poly-features.gif)
+The documentation has moved to the WooPoly documentation site.
 
-When enabled, these are also shown under Polylang settings (Languages, Settings, Custom post types and Taxonomies)
-![Languages, Settings, Custom post types and Taxonomies](https://github.com/hyyan/woo-poly-integration/blob/master/assets/polylang-settings-tax.gif)
+[Read this page: Product categories](https://hyyan.github.io/woo-poly-integration/products/categories.html)
+
+[Browse all documentation](https://hyyan.github.io/woo-poly-integration/)
